@@ -1,5 +1,5 @@
 {
- "count": 183,
+ "count": 184,
  "ok": true,
  "signatories": [
   {
@@ -306,6 +306,12 @@
    "affiliation": "University of Siena",
    "name": "Silvia Calamai",
    "orcid": null,
+   "since": "2026-11"
+  },
+  {
+   "affiliation": "University of Galati",
+   "name": "Guido Attilio Condorelli",
+   "orcid": "0009-0003-5390-568X",
    "since": "2026-11"
   },
   {
@@ -1101,5 +1107,5 @@
    "since": "2026-09"
   }
  ],
- "updated": "2026-11-28T14:35:23.645Z"
+ "updated": "2026-11-29T16:10:48.535Z"
 }
