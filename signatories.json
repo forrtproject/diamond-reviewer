@@ -1,5 +1,5 @@
 {
- "count": 184,
+ "count": 185,
  "ok": true,
  "signatories": [
   {
@@ -312,6 +312,12 @@
    "affiliation": "University of Galati",
    "name": "Guido Attilio Condorelli",
    "orcid": "0009-0003-5390-568X",
+   "since": "2026-11"
+  },
+  {
+   "affiliation": "Freie Universität Berlin",
+   "name": "Kathrin Ganz",
+   "orcid": null,
    "since": "2026-11"
   },
   {
@@ -1107,5 +1113,5 @@
    "since": "2026-09"
   }
  ],
- "updated": "2026-11-29T16:10:48.535Z"
+ "updated": "2026-11-30T13:36:05.233Z"
 }
