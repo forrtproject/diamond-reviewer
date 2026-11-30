@@ -1,5 +1,5 @@
 {
- "count": 185,
+ "count": 186,
  "ok": true,
  "signatories": [
   {
@@ -318,6 +318,12 @@
    "affiliation": "Freie Universität Berlin",
    "name": "Kathrin Ganz",
    "orcid": null,
+   "since": "2026-11"
+  },
+  {
+   "affiliation": "Faculty of Political Science, University of Zagreb",
+   "name": "Kosta Bovan",
+   "orcid": "0000-0002-5183-6065",
    "since": "2026-11"
   },
   {
@@ -1113,5 +1119,5 @@
    "since": "2026-09"
   }
  ],
- "updated": "2026-11-30T13:36:05.233Z"
+ "updated": "2026-11-30T14:12:30.416Z"
 }
