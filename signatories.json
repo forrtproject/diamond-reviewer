@@ -1,5 +1,5 @@
 {
- "count": 188,
+ "count": 189,
  "ok": true,
  "signatories": [
   {
@@ -336,6 +336,12 @@
    "affiliation": "Universitat Politècnica de Catalunya",
    "name": "Ricard Amor Kirchner",
    "orcid": "0000-0003-3302-9216",
+   "since": "2026-12"
+  },
+  {
+   "affiliation": "Universitat Politècnica de Catalunya",
+   "name": null,
+   "orcid": "0009-0000-5998-2422",
    "since": "2026-12"
   },
   {
@@ -1131,5 +1137,5 @@
    "since": "2026-09"
   }
  ],
- "updated": "2026-12-18T11:08:41.568Z"
+ "updated": "2026-12-18T16:35:21.088Z"
 }
