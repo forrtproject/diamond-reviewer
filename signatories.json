@@ -1,5 +1,5 @@
 {
- "count": 190,
+ "count": 191,
  "ok": true,
  "signatories": [
   {
@@ -347,6 +347,12 @@
   {
    "affiliation": "University of Miami",
    "name": "Sandesh Lamsal",
+   "orcid": null,
+   "since": "2026-12"
+  },
+  {
+   "affiliation": "Universitat Politècnica de Barcelona",
+   "name": "Gerard Farràs Ballabriga",
    "orcid": null,
    "since": "2026-12"
   },
@@ -1143,5 +1149,5 @@
    "since": "2026-09"
   }
  ],
- "updated": "2026-12-18T18:12:47.198Z"
+ "updated": "2026-12-18T19:08:22.401Z"
 }
