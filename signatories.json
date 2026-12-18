@@ -1,5 +1,5 @@
 {
- "count": 189,
+ "count": 190,
  "ok": true,
  "signatories": [
   {
@@ -342,6 +342,12 @@
    "affiliation": "Universitat Politècnica de Catalunya",
    "name": null,
    "orcid": "0009-0000-5998-2422",
+   "since": "2026-12"
+  },
+  {
+   "affiliation": "University of Miami",
+   "name": "Sandesh Lamsal",
+   "orcid": null,
    "since": "2026-12"
   },
   {
@@ -1137,5 +1143,5 @@
    "since": "2026-09"
   }
  ],
- "updated": "2026-12-18T16:35:21.088Z"
+ "updated": "2026-12-18T18:12:47.198Z"
 }
