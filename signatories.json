@@ -1,5 +1,5 @@
 {
- "count": 192,
+ "count": 193,
  "ok": true,
  "signatories": [
   {
@@ -359,6 +359,12 @@
   {
    "affiliation": "Universitat Politècnica de Barcelona",
    "name": "Gerard Farràs Ballabriga",
+   "orcid": null,
+   "since": "2026-12"
+  },
+  {
+   "affiliation": "University of Zagreb Faculty of Chemical Engineering and Technology",
+   "name": null,
    "orcid": null,
    "since": "2026-12"
   },
@@ -1155,5 +1161,5 @@
    "since": "2026-09"
   }
  ],
- "updated": "2026-12-18T21:36:13.962Z"
+ "updated": "2026-12-21T08:37:14.235Z"
 }
